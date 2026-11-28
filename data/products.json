@@ -1,0 +1,262 @@
+[
+  {
+    "id": "p001",
+    "sku": "TOR-M6-30",
+    "name": "Tornillo hexagonal M6 x 30",
+    "category": "Tornilleria",
+    "onHand": 420,
+    "reorderLevel": 150,
+    "location": "A-01-02",
+    "unit": "caja"
+  },
+  {
+    "id": "p002",
+    "sku": "TOR-M6-50",
+    "name": "Tornillo hexagonal M6 x 50",
+    "category": "Tornilleria",
+    "onHand": 95,
+    "reorderLevel": 120,
+    "location": "A-01-03",
+    "unit": "caja"
+  },
+  {
+    "id": "p003",
+    "sku": "TOR-M8-40",
+    "name": "Tornillo hexagonal M8 x 40",
+    "category": "Tornilleria",
+    "onHand": 260,
+    "reorderLevel": 100,
+    "location": "A-01-04",
+    "unit": "caja"
+  },
+  {
+    "id": "p004",
+    "sku": "TOR-AUT-25",
+    "name": "Tornillo autoperforante 25 mm",
+    "category": "Tornilleria",
+    "onHand": 800,
+    "reorderLevel": 300,
+    "location": "A-02-01",
+    "unit": "caja"
+  },
+  {
+    "id": "p005",
+    "sku": "TUE-M6",
+    "name": "Tuerca hexagonal M6",
+    "category": "Tornilleria",
+    "onHand": 510,
+    "reorderLevel": 200,
+    "location": "A-02-02",
+    "unit": "caja"
+  },
+  {
+    "id": "p006",
+    "sku": "TUE-M8",
+    "name": "Tuerca hexagonal M8",
+    "category": "Tornilleria",
+    "onHand": 0,
+    "reorderLevel": 200,
+    "location": "A-02-03",
+    "unit": "caja"
+  },
+  {
+    "id": "p007",
+    "sku": "ARA-M6",
+    "name": "Arandela plana M6",
+    "category": "Tornilleria",
+    "onHand": 1200,
+    "reorderLevel": 400,
+    "location": "A-02-04",
+    "unit": "caja"
+  },
+  {
+    "id": "p008",
+    "sku": "CLA-2P",
+    "name": "Clavo de acero 2 pulgadas",
+    "category": "Tornilleria",
+    "onHand": 340,
+    "reorderLevel": 150,
+    "location": "A-03-01",
+    "unit": "kg"
+  },
+  {
+    "id": "p009",
+    "sku": "CLA-3P",
+    "name": "Clavo de acero 3 pulgadas",
+    "category": "Tornilleria",
+    "onHand": 180,
+    "reorderLevel": 150,
+    "location": "A-03-02",
+    "unit": "kg"
+  },
+  {
+    "id": "p010",
+    "sku": "TAL-ELE-13",
+    "name": "Taladro electrico 13 mm",
+    "category": "Herramientas",
+    "onHand": 24,
+    "reorderLevel": 10,
+    "location": "B-01-01",
+    "unit": "unidad"
+  },
+  {
+    "id": "p011",
+    "sku": "MAR-UNI",
+    "name": "Martillo de una pieza 500 g",
+    "category": "Herramientas",
+    "onHand": 56,
+    "reorderLevel": 20,
+    "location": "B-01-02",
+    "unit": "unidad"
+  },
+  {
+    "id": "p012",
+    "sku": "LLA-SET-12",
+    "name": "Juego de llaves combinadas 12 piezas",
+    "category": "Herramientas",
+    "onHand": 9,
+    "reorderLevel": 12,
+    "location": "B-01-03",
+    "unit": "unidad"
+  },
+  {
+    "id": "p013",
+    "sku": "DES-PH2",
+    "name": "Destornillador Phillips PH2",
+    "category": "Herramientas",
+    "onHand": 140,
+    "reorderLevel": 60,
+    "location": "B-02-01",
+    "unit": "unidad"
+  },
+  {
+    "id": "p014",
+    "sku": "ALI-3M",
+    "name": "Alicate universal 8 pulgadas",
+    "category": "Herramientas",
+    "onHand": 44,
+    "reorderLevel": 25,
+    "location": "B-02-02",
+    "unit": "unidad"
+  },
+  {
+    "id": "p015",
+    "sku": "CAB-12-100",
+    "name": "Cable electrico calibre 12 rollo 100 m",
+    "category": "Electricidad",
+    "onHand": 32,
+    "reorderLevel": 15,
+    "location": "C-01-01",
+    "unit": "rollo"
+  },
+  {
+    "id": "p016",
+    "sku": "CAB-14-100",
+    "name": "Cable electrico calibre 14 rollo 100 m",
+    "category": "Electricidad",
+    "onHand": 18,
+    "reorderLevel": 15,
+    "location": "C-01-02",
+    "unit": "rollo"
+  },
+  {
+    "id": "p017",
+    "sku": "INT-SEN",
+    "name": "Interruptor sencillo blanco",
+    "category": "Electricidad",
+    "onHand": 210,
+    "reorderLevel": 80,
+    "location": "C-02-01",
+    "unit": "unidad"
+  },
+  {
+    "id": "p018",
+    "sku": "TOM-DOB",
+    "name": "Tomacorriente doble con tierra",
+    "category": "Electricidad",
+    "onHand": 175,
+    "reorderLevel": 80,
+    "location": "C-02-02",
+    "unit": "unidad"
+  },
+  {
+    "id": "p019",
+    "sku": "BRE-20A",
+    "name": "Breaker termomagnetico 20 A",
+    "category": "Electricidad",
+    "onHand": 12,
+    "reorderLevel": 20,
+    "location": "C-03-01",
+    "unit": "unidad"
+  },
+  {
+    "id": "p020",
+    "sku": "PIN-BLA-4L",
+    "name": "Pintura vinilica blanca 4 L",
+    "category": "Pintura",
+    "onHand": 64,
+    "reorderLevel": 30,
+    "location": "D-01-01",
+    "unit": "galon"
+  },
+  {
+    "id": "p021",
+    "sku": "PIN-GRI-4L",
+    "name": "Pintura vinilica gris 4 L",
+    "category": "Pintura",
+    "onHand": 22,
+    "reorderLevel": 30,
+    "location": "D-01-02",
+    "unit": "galon"
+  },
+  {
+    "id": "p022",
+    "sku": "BRO-4P",
+    "name": "Brocha de cerda 4 pulgadas",
+    "category": "Pintura",
+    "onHand": 88,
+    "reorderLevel": 40,
+    "location": "D-02-01",
+    "unit": "unidad"
+  },
+  {
+    "id": "p023",
+    "sku": "RDO-23",
+    "name": "Rodillo de felpa 23 cm",
+    "category": "Pintura",
+    "onHand": 51,
+    "reorderLevel": 30,
+    "location": "D-02-02",
+    "unit": "unidad"
+  },
+  {
+    "id": "p024",
+    "sku": "GUA-NIT-L",
+    "name": "Guantes de nitrilo talla L",
+    "category": "Seguridad",
+    "onHand": 300,
+    "reorderLevel": 120,
+    "location": "E-01-01",
+    "unit": "par"
+  },
+  {
+    "id": "p025",
+    "sku": "CAS-AMA",
+    "name": "Casco de seguridad amarillo",
+    "category": "Seguridad",
+    "onHand": 37,
+    "reorderLevel": 20,
+    "location": "E-01-02",
+    "unit": "unidad"
+  },
+  {
+    "id": "p026",
+    "sku": "LEN-CLA",
+    "name": "Lentes de proteccion claros",
+    "category": "Seguridad",
+    "onHand": 120,
+    "reorderLevel": 50,
+    "location": "E-02-01",
+    "unit": "unidad"
+  }
+]
